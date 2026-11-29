@@ -935,7 +935,7 @@
 | COPY / ADD | Instruções do Dockerfile que copiam arquivos para a imagem. ADD também extrai arquivos compactados e aceita URLS, COPY normalmente é preferido. |
 | Dangling Image | Imagem sem tag e sem referência por outra imagem (Aparece como <none>), geralmente sobra de builds. Pode ser removida com "docker image prune". |
 | Docker Desktop | Aplicativo para Windows, macOS e Linux que reúne Docker Engine, CLI, Compose, Kubernetes e interface gráfica. |
-
+| Docker Engine | Tecnologia central do Docker, composta pelo daemon, a API REST e a CLI, responsável por criar e executar contêineres. |
 
  
   </div>
