@@ -951,6 +951,9 @@
 | Image Layer | Cada camada de somente leitura da imagem, gerada por uma instrução Dockerfile e compartilhada entre imagens para economizar espaço. |
 | Init (--init) | Processo mínimo que roda como PID 1 no contêiner, tratando sinais e eliminando processos zumbis. |
 | Inspect | Comando (docker inspect) que retorna em JSON os detalhes de baixo nível de contêineres, imagens, redes e volumes. |
+| Label | Metadado em formato chave-valor, aplicando a imagens, contêineres, redes e volumes, usado para organização e automação. |
+| Layer Caching | Reaproveitamento de camadas já existentes no build. Ordenar as instruções das menos para as mais mutáveis maximiza o uso do cache. |
+| Link / Legacy Links | Mecanismo antigo para conectar contêineres. Foi substituído por redes definidas pelo usuário, com resolução de nomes por DNS. | 
 
 
  
