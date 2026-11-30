@@ -959,6 +959,8 @@
 | Multi-Stage Build | Técnica que usa vários FROM em um mesmo Dockerfile, copiando apenas os artefatos finais para a imagem resultatnte, reduzindo seu tamanho. |
 | Namespaces | Recurso do kernel Linux que isola recursos como processos, rede, sistema de arquivos, usuários e hostname entre contêineres. |
 | Network | Rede virtual que conecta contêineres entre si e com o exterior. Os drivers principais são bridge, host, overlay, macvlan e none. | 
+| Network Driver | Componente que implementa o comportamento de uma rede: bridge (padrão em um host), host (usa a rede do host), overlay (entre hosts) e macvlan (endereço MAC próprio). |
+| 
 
  
   </div>
