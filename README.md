@@ -946,7 +946,12 @@
 | EXPOSE | Instrução que documenta a porta em que o contêiner escuta. Não publica a porta no host. |
 | Healthcheck | Verificação periódica, que testa se o contêiner está funcionando, macando-o como "healthy" ou "unhealthy". |
 | Host | Máquina onde o Docker Engine está sendo executado. |
-| Image | 
+| Image | Modelo imutável, cposto por camadas de somente leitura, que contém o código, as dependências e a configuração para criar contêineres. |
+| Image Digest | Hash SHA-256 que identifica de forma única e imutável uma imagem. |
+| Image Layer | Cada camada de somente leitura da imagem, gerada por uma instrução Dockerfile e compartilhada entre imagens para economizar espaço. |
+| Init (--init) | Processo mínimo que roda como PID 1 no contêiner, tratando sinais e eliminando processos zumbis. |
+| Inspect | Comando (docker inspect) que retorna em JSON os detalhes de baixo nível de contêineres, imagens, redes e volumes. |
+
 
  
   </div>
