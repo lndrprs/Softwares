@@ -954,7 +954,10 @@
 | Label | Metadado em formato chave-valor, aplicando a imagens, contêineres, redes e volumes, usado para organização e automação. |
 | Layer Caching | Reaproveitamento de camadas já existentes no build. Ordenar as instruções das menos para as mais mutáveis maximiza o uso do cache. |
 | Link / Legacy Links | Mecanismo antigo para conectar contêineres. Foi substituído por redes definidas pelo usuário, com resolução de nomes por DNS. | 
-
+| Manifest / Manifest List | Descrição de uma imagem (Camadas e Configuração). A manifest list (ou image index) agrupa variantes para diferentes arquiteturas sob uma mesma tag. |
+| Multi-Arch Image | Imagem publicada para várias arquiteturas, selecionadas automaticamente conforme a plataforma. |
+| Multi-Stage Build | Técnica que usa vários FROM em um mesmo Dockerfile, copiando apenas os artefatos finais para a imagem resultatnte, reduzindo seu tamanho. |
+| 
 
  
   </div>
