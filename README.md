@@ -941,7 +941,12 @@
 | Dockerfile | Arquivo de texto com as instruções para construir uma imagem (FROM, RUN, COPY, CMD etc.). |
 | dockerd (Docker Daemon) | Processo em sgundo plano que escuta a API do Docker e gerencia imagens, contêineres, redes e volumes. |
 | .dockerignore | Arquivo que lista o que deve ser excluído do build context, reduzindo o tamanho e o tempo de build. |
-| 
+| ENTRYPOINT | Instrução do Dockerfile que define o executável principal do contêiner. |
+| ENV | Instrução do Dockerfile que define variáveis de ambiente, disponíveis no build e no contêiner em execução. |
+| EXPOSE | Instrução que documenta a porta em que o contêiner escuta. Não publica a porta no host. |
+| Healthcheck | Verificação periódica, que testa se o contêiner está funcionando, macando-o como "healthy" ou "unhealthy". |
+| Host | Máquina onde o Docker Engine está sendo executado. |
+| Image | 
 
  
   </div>
