@@ -957,7 +957,8 @@
 | Manifest / Manifest List | Descrição de uma imagem (Camadas e Configuração). A manifest list (ou image index) agrupa variantes para diferentes arquiteturas sob uma mesma tag. |
 | Multi-Arch Image | Imagem publicada para várias arquiteturas, selecionadas automaticamente conforme a plataforma. |
 | Multi-Stage Build | Técnica que usa vários FROM em um mesmo Dockerfile, copiando apenas os artefatos finais para a imagem resultatnte, reduzindo seu tamanho. |
-| 
+| Namespaces | Recurso do kernel Linux que isola recursos como processos, rede, sistema de arquivos, usuários e hostname entre contêineres. |
+| Network | Rede virtual que conecta contêineres entre si e com o exterior. Os drivers principais são bridge, host, overlay, macvlan e none. | 
 
  
   </div>
