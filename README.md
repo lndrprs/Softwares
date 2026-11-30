@@ -936,6 +936,12 @@
 | Dangling Image | Imagem sem tag e sem referência por outra imagem (Aparece como <none>), geralmente sobra de builds. Pode ser removida com "docker image prune". |
 | Docker Desktop | Aplicativo para Windows, macOS e Linux que reúne Docker Engine, CLI, Compose, Kubernetes e interface gráfica. |
 | Docker Engine | Tecnologia central do Docker, composta pelo daemon, a API REST e a CLI, responsável por criar e executar contêineres. |
+| Docker Hub | Registro público padrão do Docker, para publicar e baixar imagens, com repositórios públicos e privados. |
+| Docker Scout | Ferramenta que analisa imagens, identifica vulnerabilidades (CVEs) e gera recomendações de correção. |
+| Dockerfile | Arquivo de texto com as instruções para construir uma imagem (FROM, RUN, COPY, CMD etc.). |
+| dockerd (Docker Daemon) | Processo em sgundo plano que escuta a API do Docker e gerencia imagens, contêineres, redes e volumes. |
+| .dockerignore | Arquivo que lista o que deve ser excluído do build context, reduzindo o tamanho e o tempo de build. |
+| 
 
  
   </div>
