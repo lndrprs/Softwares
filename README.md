@@ -979,8 +979,13 @@
 | Slim / Alpine / Distroless | Variantes de imagens menores. Alpine usa distro mínima. Distroless contém apenas a aplicação e suas dependências, sem shell nem gerenciador de pacotes. |
 | Stack | Conjunto de serviços implantado no Docker Swarm a partir de um Compose File (Docker Stack Deploy). |
 | Storage Driver | Componente que gerencia como as camadas de imagem e a camada gravável do contêiner são armazenadas. | 
-| Swarm (Docker Swarm) | Modo de orquestração nativo do Docker, que agrupa hosts em um cluster e distribui serviços entre eles. |
-| 
+| Tag | Rótulo legível que aponta para uma versão de uma imagen. É mutável, e a tag padrão é latest. |
+| tmpfs mount | Montagem em memória RAM, temporária, e que não persistem disco. Útil para dados sensíveis ou efêmeros. |
+| Union Filesystem (UnionFS) | Sistema de arquivos que sobrepõe várias camadas em uma única visão unificada, base do armazenamento em camadas de imagens. |
+| USER | Instrução do Dockerfile que define o usuário (e grupo) que executa os comandos seguintes e o processo do contêiner. Usar o usuário não-root é uma boa prática. |
+| Volume | Armazenamento persistente gerenciado pelo Docker, independente do ciclo de vida do contêiner. É a forma recomendada de guardar dados. |
+| Bind Mount | Montagem de um diretório ou arquivo do host dentro do contêiner, com acesso direto ao sistema de arquivos do host. |
+| WORKDIR | Instrução do Dockerfile que define o diretório de trabalho para as instruções seguintes e parao contêiner em execução. | 
 
  
   </div>
