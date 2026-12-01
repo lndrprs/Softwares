@@ -975,7 +975,11 @@
 | runc | Runtime de baixo nível, compatível com OCI, que de fato cria e executa os contêineres. |
 | RUN | Instrução do Dockerfile que executa comandos durante o build e grava o resultado em uma nova camada. |
 | Secret | Dado sensível (Senhas, tokens, chaves), fornecido ao Build ou ao contêiner de forma segura, sem ser gravado nas camadas da imagem. |
-| Service | No Compose, definição de um contêiner ()
+| Service | No Compose, definição de um contêiner (Imagem, portas, volumes, variáveis). No Swam, definição de uma tarefa distribuída no cluster. |
+| Slim / Alpine / Distroless | Variantes de imagens menores. Alpine usa distro mínima. Distroless contém apenas a aplicação e suas dependências, sem shell nem gerenciador de pacotes. |
+| Stack | Conjunto de serviços implantado no Docker Swarm a partir de um Compose File (Docker Stack Deploy). |
+| Storage Driver | Componente que gerencia como as camadas de imagem e a camada gravável do contêiner são armazenadas. | 
+|
 
  
   </div>
