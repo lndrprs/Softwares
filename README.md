@@ -968,7 +968,14 @@
 | Privileged Mode | Modo (--privileged) em que o contêiner recebe quase todas as permissões do host. Deve ser evitado por risco de segurança. |
 | Prune | Comandos que removem recursos não utilizados, como contêineres parados, redes, imagens e cache. |
 | Pull / Push | Pull baixa a imagem de um registro. Push envia uma imagem à ele. |
-| Registry | 
+| Registry | Serviço que armazena e distribui imagens (Docker Hub, GitHub Container Registry, Amazon ECR, Google Artifact Registry, Harbor). |
+| Repository | Conjunto de imagens relacionadas em um registros, diferenciadas por tags. |
+| Restart Policy | Política que define se o contêiner reinicia automaticamente: No, On-Failure, Always, Unless-Stopped. |
+| Rootless Mode | Modo em que o daemon e os contêineres rodam sem privilégios de root no host, reduzindo o impacto de uma possível invasão. |
+| runc | Runtime de baixo nível, compatível com OCI, que de fato cria e executa os contêineres. |
+| RUN | Instrução do Dockerfile que executa comandos durante o build e grava o resultado em uma nova camada. |
+| Secret | Dado sensível (Senhas, tokens, chaves), fornecido ao Build ou ao contêiner de forma segura, sem ser gravado nas camadas da imagem. |
+| Service | No Compose, definição de um contêiner ()
 
  
   </div>
