@@ -960,7 +960,11 @@
 | Namespaces | Recurso do kernel Linux que isola recursos como processos, rede, sistema de arquivos, usuários e hostname entre contêineres. |
 | Network | Rede virtual que conecta contêineres entre si e com o exterior. Os drivers principais são bridge, host, overlay, macvlan e none. | 
 | Network Driver | Componente que implementa o comportamento de uma rede: bridge (padrão em um host), host (usa a rede do host), overlay (entre hosts) e macvlan (endereço MAC próprio). |
-| 
+| OCI (Open Container Initiative) | Padrão aberto que define os formatos de imagem (Image Spec) e de execução (Runtime Spec), garantindo interoperabilidade entre ferramentas. |
+| Orphan Container | Contêiner parado ou fora de uso que continua ocupando espaço, geralmente esquecido. |
+| Overlay Network | Rede que conecta contêineres de diferentes hosts, usada pelo Docker Swarm. |
+| Overlay 2 | Driver de armazenamento padrão, que empilha camadas de imagem usando OverlayFS e uma camada gravável para o contêiner. |
+| Port Mapping (-p) | 
 
  
   </div>
