@@ -979,7 +979,8 @@
 | Slim / Alpine / Distroless | Variantes de imagens menores. Alpine usa distro mínima. Distroless contém apenas a aplicação e suas dependências, sem shell nem gerenciador de pacotes. |
 | Stack | Conjunto de serviços implantado no Docker Swarm a partir de um Compose File (Docker Stack Deploy). |
 | Storage Driver | Componente que gerencia como as camadas de imagem e a camada gravável do contêiner são armazenadas. | 
-|
+| Swarm (Docker Swarm) | Modo de orquestração nativo do Docker, que agrupa hosts em um cluster e distribui serviços entre eles. |
+| 
 
  
   </div>
