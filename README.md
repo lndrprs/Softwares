@@ -964,7 +964,11 @@
 | Orphan Container | Contêiner parado ou fora de uso que continua ocupando espaço, geralmente esquecido. |
 | Overlay Network | Rede que conecta contêineres de diferentes hosts, usada pelo Docker Swarm. |
 | Overlay 2 | Driver de armazenamento padrão, que empilha camadas de imagem usando OverlayFS e uma camada gravável para o contêiner. |
-| Port Mapping (-p) | 
+| Port Mapping (-p) | Publicação de uma porta do contêiner em uma porta do host (ex.: -p 8080:80). |
+| Privileged Mode | Modo (--privileged) em que o contêiner recebe quase todas as permissões do host. Deve ser evitado por risco de segurança. |
+| Prune | Comandos que removem recursos não utilizados, como contêineres parados, redes, imagens e cache. |
+| Pull / Push | Pull baixa a imagem de um registro. Push envia uma imagem à ele. |
+| Registry | 
 
  
   </div>
