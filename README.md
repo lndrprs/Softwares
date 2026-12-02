@@ -991,6 +991,20 @@
   </div>
   </details>        
 
+  <details>
+  <summary> 3.1.2. Boas Práticas </summary>
+  <div align="Center">
+
+<br>  
+
+| Objetivo | Diretriz | Explicação |
+|----------|----------|------------|
+| | |
+
+ 
+  </div>
+  </details>          
+
 </div>
 </details>
 
