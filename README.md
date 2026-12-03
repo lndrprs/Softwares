@@ -999,7 +999,12 @@
 
 | Objetivo | Diretriz | Explicação |
 |----------|----------|------------|
-| | |
+| Armazenamento | Evitar gravar dados na camada gravável do contêiner | Os dados se perdem quando o contêiner é removido e a escrita nessa camada é mais lenta. Usar volumes para dados persistentes. |
+| Armazenamento | Fazer Backup dos Volumes | Volumes têm ciclo de vida independente, mas não são protegidos automaticamente. Fazer backups periódicos com ferramentas externas ou contêineres auxiliares. |
+| Armazenamento | Preferir "Volumes" a "Bind Mounts", em produção | Volumes são gerenciados pelo Docker, mais portáteis e independente da estrutura de diretórios do host. Bind Mounts ficam melhores no desenvolvimento. |
+| Armazenamento | Usar tmpfs para dados efêmeros ou sensíveis | Os dados ficam apenas na memória e não persistem em disco, o que reduz o risco de vazamento. | 
+| Build e Cache | Construir imagens multiplataforma com buildx | Permite gerar imagens para amd64 e arm64 com uma única tag, atendendo a diferentes arquiteturas. |
+
 
  
   </div>
