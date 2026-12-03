@@ -1004,6 +1004,12 @@
 | Armazenamento | Preferir "Volumes" a "Bind Mounts", em produção | Volumes são gerenciados pelo Docker, mais portáteis e independente da estrutura de diretórios do host. Bind Mounts ficam melhores no desenvolvimento. |
 | Armazenamento | Usar tmpfs para dados efêmeros ou sensíveis | Os dados ficam apenas na memória e não persistem em disco, o que reduz o risco de vazamento. | 
 | Build e Cache | Construir imagens multiplataforma com buildx | Permite gerar imagens para amd64 e arm64 com uma única tag, atendendo a diferentes arquiteturas. |
+| Build e Cache | Habilitar o BuildKit | Oferece builds paralelos, cache mais eficiente e suporte a secrets e cache mounts. É o padrão nas versões recentes. | 
+| Build e Cache | Ordernar instruções das menos para as mais mutáveis | Copiar primeiro os arquivos de dependências e instalar os pacotes, deixando o código-fonte por último, para reaproveitar o cache. |
+| Build e Cache | Usar .dockerignore | Exclui .git, node_modules, logs e arquivos locais do Build Context, reduzindo o tempo do build e o risco de vazar dados. |
+| Build e Cache | Usar cache mounts (--mount=type=cache) | Mantém o cache de gerenciadores de pacotes (pip, npm, apt) entre builds, sem gravá-lo na imagem. |
+| Build e Cache | Usar Multi-Stage Builds | Separar a compilação da execução, mantendo a imagem final só com o necessário - menor de espaço e mais segura. |
+| CI / CD | Assinar e Verificar Imagens | | 
 
 
  
