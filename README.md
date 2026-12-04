@@ -1014,7 +1014,10 @@
 | CI / CD | Reconstruir Imagens Regularmente | Atualiza a imagem base e as dependências com correções de segurança, mesmo sem mudanças no código. |
 | CI / CD | Usar cache de Build no CI | Opções como --cache-from e --cache-to aceleram os builds em ambientes que não preservam o cache local. |
 | CI / CD | Validar o Dockerfile com um linter | Ferramentas como o Hadolint apontam más práticas e erros comuns antes do build. |
-| 
+| Compose | Definir healthchecks nos serviços | Permite saber se cada serviço está realmente pronto, e não apenas em execução. | 
+| Compose | Não versionar arquivos .env com segredos | Usar .env.example como modelo e injetar os valores reais pelo ambiente ou por um gerenciador de segredos. |
+| Compose | Separar configurações por ambiente | Usar múltiplos arquivos (Compose.override.yaml) ou profiles em vez de duplicar o arquivo principal. |
+| Compose | Usar depends_on com condition: service_healthy | Garante que um serviço só inicie depois de suas dependências estare, saudáveis, evitando falhas de inicialização. | 
 
 
  
