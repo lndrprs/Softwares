@@ -1009,7 +1009,12 @@
 | Build e Cache | Usar .dockerignore | Exclui .git, node_modules, logs e arquivos locais do Build Context, reduzindo o tempo do build e o risco de vazar dados. |
 | Build e Cache | Usar cache mounts (--mount=type=cache) | Mantém o cache de gerenciadores de pacotes (pip, npm, apt) entre builds, sem gravá-lo na imagem. |
 | Build e Cache | Usar Multi-Stage Builds | Separar a compilação da execução, mantendo a imagem final só com o necessário - menor de espaço e mais segura. |
-| CI / CD | Assinar e Verificar Imagens | | 
+| CI / CD | Assinar e Verificar Imagens | Usar ferramentas como Cosign ou Docker Content Trust para garantir a origem e a integridade das imagens. |
+| CI / CD | Escanear imagens no Pipeline | Ferramentas como Docker Scout, Trivy ou Grype detectam vulnerabilidades (CVEs) antes do deploy. |
+| CI / CD | Reconstruir Imagens Regularmente | Atualiza a imagem base e as dependências com correções de segurança, mesmo sem mudanças no código. |
+| CI / CD | Usar cache de Build no CI | Opções como --cache-from e --cache-to aceleram os builds em ambientes que não preservam o cache local. |
+| CI / CD | Validar o Dockerfile com um linter | Ferramentas como o Hadolint apontam más práticas e erros comuns antes do build. |
+| 
 
 
  
