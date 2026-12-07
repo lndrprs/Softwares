@@ -1038,9 +1038,10 @@
 | Recursos | Definir limites de CPU e memória | Opções como --memory - --cpus impedem que um contêiner consuma todos os recursos do host. |
 | Recursos | Limitar o número de processos | A opção --pids-limit protege contra fork bombs e vazamentos de processos. |
 | Recursos | Monitorar o consumo | Use docker stats, cADvisor ou Prometheus para ajustar os limites com base no uso real. |
-| 
-
-
+| Rede | Não publicar portas desnecessárias | Cada porta publicada amplia a exposição. Serviços internos devem se comunicar pela rede do Docker. |
+| Rede | Restringir o Bind a localhost quando possível | Usar "-p 127.0.0.1:8080:80" para que a porta não fique acessível externamente. |
+| Rede | Segmentar redes por função | Separar, por exemplo, "frontend" e "backend", para que um serviço comprometido não alcance todos os outros. |
+| Rede | Usar redes definidas pelo usuário | Oferecem resolução de nomes por DNS e melhor isolamento do que a rede bridge padrão. |
 
  
   </div>
