@@ -1024,7 +1024,11 @@
 | Contêineres | Rodar um processo por contêiner | Facilita o escalonamento, os logs, as atualizações e o isolamento de falhas. |
 | Contêineres | Usar --rm em tarefas temporárias | Remove o contêiner ao terminar, evitando acúmulo de contêineres parados. |
 | Dockerfile | Combinar comandos RUN relacionados | Reduz o número de camadas. Limpe o cache de pacotes (ex.: rm -rf /var/lib/apt/lists/*) na mesma instrução para não ocupar espaço. |
-
+| Dockerfile | Definir WORKDIR explicitamente | Evita cd espalhados e deixa o diretório de trabalho previsível. | 
+| Dockerfile | Fixar versões de pacotes e dependências | Garante builds reprodutíveis e evita mudanças inesperadas causadas por novas versões. |
+| Dockerfile | Preferir COPY a ADD | COPY é mais previsível. O ADD extrai arquivos e aceita URLs, o que pode causar efeitos inesperados. |
+| Dockerfile | Usar a forma exec em CMD e ENTRYPOINT | A forma ("executavel, "arg") faz o processo receber sinais como SIGTERM diretamente, permitindo encerramento limpo. |
+| 
 
 
  
