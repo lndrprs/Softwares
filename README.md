@@ -1018,6 +1018,7 @@
 | Compose | Não versionar arquivos .env com segredos | Usar .env.example como modelo e injetar os valores reais pelo ambiente ou por um gerenciador de segredos. |
 | Compose | Separar configurações por ambiente | Usar múltiplos arquivos (Compose.override.yaml) ou profiles em vez de duplicar o arquivo principal. |
 | Compose | Usar depends_on com condition: service_healthy | Garante que um serviço só inicie depois de suas dependências estare, saudáveis, evitando falhas de inicialização. | 
+| Contêineres | Configurar variáveis por ambiente | Mantém a mesma imagem para todos os ambientes alterando apenas a configuração (princípio 12-Factor). |
 
 
  
