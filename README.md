@@ -1028,7 +1028,11 @@
 | Dockerfile | Fixar versões de pacotes e dependências | Garante builds reprodutíveis e evita mudanças inesperadas causadas por novas versões. |
 | Dockerfile | Preferir COPY a ADD | COPY é mais previsível. O ADD extrai arquivos e aceita URLs, o que pode causar efeitos inesperados. |
 | Dockerfile | Usar a forma exec em CMD e ENTRYPOINT | A forma ("executavel, "arg") faz o processo receber sinais como SIGTERM diretamente, permitindo encerramento limpo. |
-| 
+| Imagens | Escolher imagens base oficiais e mínimas | Opções como alpine, slim, ou distroless reduzem o tamanho e a superfície de ataque. |
+| Imagens | Manter as imagens pequenas | Imagens menores são baixadas mais rápido, ocupam menos espaço e têm menos vulnerabilidades. |
+| Imagens | Não incluir ferramentas de build e depuração na imagem final | Compiladores, curl, git e shells ampliam a superfície de ataque sem utilidade em produção. |
+| Imagens | Remover arquivos desnecessários | Elimine caches, documentação e arquivos temporários para reduzir o tamanho da imagem. |
+ 
 
 
  
