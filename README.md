@@ -1035,7 +1035,10 @@
 | Logs | Configurar rotação de logs | Usar max-size e max-file no driver json-file para evitar que os logs encham o disco. |
 | Logs | Escrever logs em stdout e stderr | O docker captura esses fluxos e os integra a log drivers e ferramentas de observabilidade, sem gravar arquivos dentro do contêiner. |
 | Logs | Usar o log driver adequado | Para ambientes maiores, envie os logs a um sistema centralizado (Fluentd, Loki, Elastic, Splunk). |
-
+| Recursos | Definir limites de CPU e memória | Opções como --memory - --cpus impedem que um contêiner consuma todos os recursos do host. |
+| Recursos | Limitar o número de processos | A opção --pids-limit protege contra fork bombs e vazamentos de processos. |
+| Recursos | Monitorar o consumo | Use docker stats, cADvisor ou Prometheus para ajustar os limites com base no uso real. |
+| 
 
 
 
