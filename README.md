@@ -1032,7 +1032,11 @@
 | Imagens | Manter as imagens pequenas | Imagens menores são baixadas mais rápido, ocupam menos espaço e têm menos vulnerabilidades. |
 | Imagens | Não incluir ferramentas de build e depuração na imagem final | Compiladores, curl, git e shells ampliam a superfície de ataque sem utilidade em produção. |
 | Imagens | Remover arquivos desnecessários | Elimine caches, documentação e arquivos temporários para reduzir o tamanho da imagem. |
- 
+| Logs | Configurar rotação de logs | Usar max-size e max-file no driver json-file para evitar que os logs encham o disco. |
+| Logs | Escrever logs em stdout e stderr | O docker captura esses fluxos e os integra a log drivers e ferramentas de observabilidade, sem gravar arquivos dentro do contêiner. |
+| Logs | Usar o log driver adequado | Para ambientes maiores, envie os logs a um sistema centralizado (Fluentd, Loki, Elastic, Splunk). |
+
+
 
 
  
