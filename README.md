@@ -1019,6 +1019,12 @@
 | Compose | Separar configurações por ambiente | Usar múltiplos arquivos (Compose.override.yaml) ou profiles em vez de duplicar o arquivo principal. |
 | Compose | Usar depends_on com condition: service_healthy | Garante que um serviço só inicie depois de suas dependências estare, saudáveis, evitando falhas de inicialização. | 
 | Contêineres | Configurar variáveis por ambiente | Mantém a mesma imagem para todos os ambientes alterando apenas a configuração (princípio 12-Factor). |
+| Contêineres | Manter os contêineres stateless | Contêineres devem ser descartáveis e substituíveis. O estado deve ficar em volumes ou serviços externos. |
+| Contêineres | Não instalar SSH no Contêiner | Usar "docker exec" para acesso pontual. SSH aumenta a superfície de ataque e vai contra o modelo de contêineres. |
+| Contêineres | Rodar um processo por contêiner | Facilita o escalonamento, os logs, as atualizações e o isolamento de falhas. |
+| Contêineres | Usar --rm em tarefas temporárias | Remove o contêiner ao terminar, evitando acúmulo de contêineres parados. |
+| Dockerfile | Combinar comandos RUN relacionados | Reduz o número de camadas. Limpe o cache de pacotes (ex.: rm -rf /var/lib/apt/lists/*) na mesma instrução para não ocupar espaço. |
+
 
 
  
