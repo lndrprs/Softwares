@@ -1046,7 +1046,11 @@
 | Saúde e Monitoramento | Definir política de reinício | Usar restart: unless-stopped ou on-failure para recuperar automaticamente contêineres que falham. |
 | Saúde e Monitoramento | Monitorar métricas e logs | Coletar métricas com cAdvisor, Prometheus ou ferramentas de APM, e centralizar os logs. |
 | Saúde e Monitoramento | Tratar sinais para encerramento gracioso | A aplicação deve tratar sigterm e finaçzar conexões. Usar --init para lidar com sinais e processos zumbis. |
-| 
+| Segurança | Atualizar o Docker Engine e as imagens | Correções de segurança do Daemon e da imagem base reduzem o risco de exploração de falhas conhecidas. |
+| Segurança | Escanear vulnerabilidades | Analisar as imagens regularmente e corrija as CVEs críticas. |
+| Segurança | Montar o sistema de arquivos como somente leitura | A opção --read-only impede alterações no contêiner. Usar tmpfs ou volumes apenas onde houver escrita. |
+| Segurança | Não colocar segredos em ENV nem na imagem | Valores em ENV ou em camadas ficam visíveis no histórico da imagem. Usar secrets do Docker ou um cofre de segredos. |
+| Segurança | Não executar como root | 
  
   </div>
   </details>          
