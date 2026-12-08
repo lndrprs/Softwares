@@ -1042,7 +1042,11 @@
 | Rede | Restringir o Bind a localhost quando possível | Usar "-p 127.0.0.1:8080:80" para que a porta não fique acessível externamente. |
 | Rede | Segmentar redes por função | Separar, por exemplo, "frontend" e "backend", para que um serviço comprometido não alcance todos os outros. |
 | Rede | Usar redes definidas pelo usuário | Oferecem resolução de nomes por DNS e melhor isolamento do que a rede bridge padrão. |
-
+| Saúde e Monitoramento | Definir Healthcheck | Permite ao Docker saber se a aplicação está respondendo ao reagir a falhas. |
+| Saúde e Monitoramento | Definir política de reinício | Usar restart: unless-stopped ou on-failure para recuperar automaticamente contêineres que falham. |
+| Saúde e Monitoramento | Monitorar métricas e logs | Coletar métricas com cAdvisor, Prometheus ou ferramentas de APM, e centralizar os logs. |
+| Saúde e Monitoramento | Tratar sinais para encerramento gracioso | A aplicação deve tratar sigterm e finaçzar conexões. Usar --init para lidar com sinais e processos zumbis. |
+| 
  
   </div>
   </details>          
