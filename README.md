@@ -1056,7 +1056,10 @@
 | Segurança | Remover capabilities desnecessárias | Use --cap-drop ALL e adicione somente o que for preciso com --cap-add. |
 | Segurança | Usar modo rootless | O daemon e os contêineres rodam sem root no host, reduzindo o impacto de uma possível fuga do contêiner. |
 | Segurança | Usar no-new-privileges | A opção --security-opt no-new-privileges impede que processos ganhem privilégios adicionais. |
-
+| Tags e Versionamento | Aplicar labels no padrão OCI | Labels como org.opencontainers.image.source e version documentam origem, versão e responsável pela imagem. |
+| Tags e Versionamento | Evitar a tag latest | Ela é mutável e imprevisível. Usar versões explícitas para builds e deploys reprodutíveis. |
+| Tags e Versionamento | Fixar imagens por versão ou digest | O digest é imutável e garante que a mesma imagem seja usada sempre. |
+| Tags e Versionamento | Usar versionamento semântico | Tags como 1.4.2, 1.4 e 1 facilitam o controle de atualizações e rollbacks. |
  
   </div>
   </details>          
