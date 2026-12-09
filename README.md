@@ -1050,7 +1050,13 @@
 | Segurança | Escanear vulnerabilidades | Analisar as imagens regularmente e corrija as CVEs críticas. |
 | Segurança | Montar o sistema de arquivos como somente leitura | A opção --read-only impede alterações no contêiner. Usar tmpfs ou volumes apenas onde houver escrita. |
 | Segurança | Não colocar segredos em ENV nem na imagem | Valores em ENV ou em camadas ficam visíveis no histórico da imagem. Usar secrets do Docker ou um cofre de segredos. |
-| Segurança | Não executar como root | 
+| Segurança | Não executar como root | Usar a instrução USER com um usuário sem privilégios, para limitar o impacto de uma invasão. |
+| Segurança | Não montar o docker.sock em contêineres | Acesso ao socket equivale a acesso root no host. Evite, ou limite com um proxy restritivo. |
+| Segurança | Não usar --privileged | Concede quase todas as permissões do host ao contêiner. Prefira adicionar apenas as capabilities necessárias. |
+| Segurança | Remover capabilities desnecessárias | Use --cap-drop ALL e adicione somente o que for preciso com --cap-add. |
+| Segurança | Usar modo rootless | O daemon e os contêineres rodam sem root no host, reduzindo o impacto de uma possível fuga do contêiner. |
+| Segurança | Usar no-new-privileges | A opção --security-opt no-new-privileges impede que processos ganhem privilégios adicionais. |
+
  
   </div>
   </details>          
