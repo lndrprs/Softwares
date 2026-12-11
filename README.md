@@ -1064,6 +1064,20 @@
   </div>
   </details>          
 
+  <details>
+  <summary> 3.1.3. Casos de Uso </summary>
+  <div align="Center">
+
+<br>  
+
+| Objetivo | Diretriz | Explicação |
+|----------|----------|------------|
+| | |
+ 
+  </div>
+  </details>          
+  
+
 </div>
 </details>
 
