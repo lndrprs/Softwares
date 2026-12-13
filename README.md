@@ -1070,9 +1070,9 @@
 
 <br>  
 
-| Objetivo | Diretriz | Explicação |
-|----------|----------|------------|
-| | |
+| Caso | Motivo |
+|------|--------|
+| |
  
   </div>
   </details>          
