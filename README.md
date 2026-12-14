@@ -919,7 +919,6 @@
 
 <br>  
 
-| Termo | Descrição |
 |-------|-----------|
 | Base Image | Imagem inicial sobre a qual outra é construída, definida pela instrução "FROM". |
 | BuildKit | Motor de Build do Docker. Padrão nas versões recentes. |
@@ -1070,17 +1069,20 @@
 
 <br>  
 
-| Caso | Motivo |
-|------|--------|
-| Ambiente de Desenvolvimento Padronizado | Todos da equipe rodam as mesmas versões de runtime, banco e dependências. |
-| Empacotamento de aplicações para deploy | A imagem contém a aplicação e suas dependências, rodando igual em Dev., Hml e Prd. |
-| Pipelines de CI/CD | Builds e testes rodam em ambientes limpos, descartáveis e reproduzíveis. |
-| Microsserviços | Cada serviço tem seu próprio ambiente, versão de linguagem e ciclo de deploy, de forma isolada. |
-| Stacks Locais com Vários Serviços | O Docker Compose sobe aplicação, banco, cache e fila com um único comando. |
-| Testes de Integração | Bancos e dependências efêmeras são criados e destruídos a cada execução. |
-| Experimentação Rápida | Testar uma ferramenta nova sem instalar nada no host. |
-| Implantações Pequenas e Médias | Um servidor único ou poucos hosts com Compose atendem muitos projetos sem a complexidade de um orquestrador. |
-| Migração Gradual de Aplicações Legadas | Colocar uma aplicação antiga em um contêiner é um primeiro passo para modernização, com menos esforço para reescrita. | 
+
+
+
+| Cenário | Caso | Motivo |
+|---------|------|--------|
+| Natural | Ambiente de Desenvolvimento Padronizado | Todos da equipe rodam as mesmas versões de runtime, banco e dependências. |
+| Natural | Empacotamento de aplicações para deploy | A imagem contém a aplicação e suas dependências, rodando igual em Dev., Hml e Prd. |
+| Natural | Pipelines de CI/CD | Builds e testes rodam em ambientes limpos, descartáveis e reproduzíveis. |
+| Natural | Microsserviços | Cada serviço tem seu próprio ambiente, versão de linguagem e ciclo de deploy, de forma isolada. |
+| Natural | Stacks Locais com Vários Serviços | O Docker Compose sobe aplicação, banco, cache e fila com um único comando. |
+| Natural | Testes de Integração | Bancos e dependências efêmeras são criados e destruídos a cada execução. |
+| Natural | Experimentação Rápida | Testar uma ferramenta nova sem instalar nada no host. |
+| Natural | Implantações Pequenas e Médias | Um servidor único ou poucos hosts com Compose atendem muitos projetos sem a complexidade de um orquestrador. |
+| Natural | Migração Gradual de Aplicações Legadas | Colocar uma aplicação antiga em um contêiner é um primeiro passo para modernização, com menos esforço para reescrita. |
 
   </div>
   </details>          
