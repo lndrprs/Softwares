@@ -1083,6 +1083,9 @@
 | Natural | Experimentação Rápida | Testar uma ferramenta nova sem instalar nada no host. |
 | Natural | Implantações Pequenas e Médias | Um servidor único ou poucos hosts com Compose atendem muitos projetos sem a complexidade de um orquestrador. |
 | Natural | Migração Gradual de Aplicações Legadas | Colocar uma aplicação antiga em um contêiner é um primeiro passo para modernização, com menos esforço para reescrita. |
+| Outra Tecnologia | Segurança mais Rígida, sem daemon com privilégios (Podman) | Funciona sem daemon e por padrão sem root, com CLI compatível com a do Docker. Comum em ambientes Red Hat. |
+| Outra Tecnologia | Licenciamento do Docker Desktop em Empresas Grandes (Podman, Rancher, Colima, OrbStack) | Docker Desktop exige assinatura paga em empresas acima de certo porte. |
+| Outra Tecnologia | Orquestração em largsa escala, alta disponibilidade e autoescalonamento (Kubernetes) | Oferece escalonamento, self-healing, rolling updates e um grande ecossistema. Docker Swarm tem menos adoção e evolução. | 
 
   </div>
   </details>          
