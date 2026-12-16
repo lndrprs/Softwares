@@ -1086,6 +1086,9 @@
 | Outra Tecnologia | Segurança mais Rígida, sem daemon com privilégios (Podman) | Funciona sem daemon e por padrão sem root, com CLI compatível com a do Docker. Comum em ambientes Red Hat. |
 | Outra Tecnologia | Licenciamento do Docker Desktop em Empresas Grandes (Podman, Rancher, Colima, OrbStack) | Docker Desktop exige assinatura paga em empresas acima de certo porte. |
 | Outra Tecnologia | Orquestração em largsa escala, alta disponibilidade e autoescalonamento (Kubernetes) | Oferece escalonamento, self-healing, rolling updates e um grande ecossistema. Docker Swarm tem menos adoção e evolução. | 
+| Outra Tecnologia | Isolamento forte entre cargas não confiáveis (gVisor, Kata Containers, Firecracker) | Contêineres compartilham o kernel do host, o que é um risco em cenários multi-tenant ou com código de terceiros. |
+| Outra Tecnologia | Isolamento Total, outro Kernel ou S.O (VMs, KVM, VMware, Hyper-V, VirtualBox) | Contêineres compartilham o kernel do host, e uma VM roda um S.O próprio. |
+| Outra Tecnologia | Ambientes que se comportam como Mini Servidores persistentes (LXC / LXD, Incus) | Contêineres de sistema, com init, múltiplos processos e ciclo de vida longo, parecidos com uma VM leve. |
 
   </div>
   </details>          
