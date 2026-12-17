@@ -1069,9 +1069,6 @@
 
 <br>  
 
-
-
-
 | Cenário | Caso | Motivo |
 |---------|------|--------|
 | Natural | Ambiente de Desenvolvimento Padronizado | Todos da equipe rodam as mesmas versões de runtime, banco e dependências. |
@@ -1089,6 +1086,12 @@
 | Outra Tecnologia | Isolamento forte entre cargas não confiáveis (gVisor, Kata Containers, Firecracker) | Contêineres compartilham o kernel do host, o que é um risco em cenários multi-tenant ou com código de terceiros. |
 | Outra Tecnologia | Isolamento Total, outro Kernel ou S.O (VMs, KVM, VMware, Hyper-V, VirtualBox) | Contêineres compartilham o kernel do host, e uma VM roda um S.O próprio. |
 | Outra Tecnologia | Ambientes que se comportam como Mini Servidores persistentes (LXC / LXD, Incus) | Contêineres de sistema, com init, múltiplos processos e ciclo de vida longo, parecidos com uma VM leve. |
+| Outra Tecnologia | Funções curtas e orientadas a eventos, sem gerenciar infraestrutura (AWS Lambda, Azure Functions) | Escalam a zero, cobram por execução e dispensam gerenciar hosts. |
+| Outra Tecnologia | Rodar contêineres sem gerenciar servidores ou cluster (AWS Fargate, Azure Container Apps) | Você fornece a imagem, e a plataforma cuida da infraestrutura e do escalonamento. | 
+| Outra Tecnologia | Deploy simples de aplicações sem lidar com contêineres (PaaS - Heroku, Rendes, Fly.io, Railway) | Menos controle, porém com muito menos trabalho operacional. |
+| Outra Tecnologia | Builds sem acesso a um daemon (Buildah, Kaniko, BuildKit isolado) | Constroem imagens sem exigir um daemon com privilégios elevados. |
+| Outra Tecnologia | Imagens sem Dockerfile, para uma linguagem específica (Jib, ko, Cloud Native Buildpacks) | Geram imagens otimizadas e seguras diretamente do código, sem escrever Dockerfile. |
+| 
 
   </div>
   </details>          
