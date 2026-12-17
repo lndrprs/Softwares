@@ -1091,7 +1091,12 @@
 | Outra Tecnologia | Deploy simples de aplicações sem lidar com contêineres (PaaS - Heroku, Rendes, Fly.io, Railway) | Menos controle, porém com muito menos trabalho operacional. |
 | Outra Tecnologia | Builds sem acesso a um daemon (Buildah, Kaniko, BuildKit isolado) | Constroem imagens sem exigir um daemon com privilégios elevados. |
 | Outra Tecnologia | Imagens sem Dockerfile, para uma linguagem específica (Jib, ko, Cloud Native Buildpacks) | Geram imagens otimizadas e seguras diretamente do código, sem escrever Dockerfile. |
-| 
+| Outra Tecnologia | Builds reprodutíveis e gerenciamento declarativo de dependências (Nix) | Garante ambientes determinísticos, sem depender de camadas de imagem. |
+| Outra Tecnologia | Máxima performance, acesso direto ao hardwaare (Bare Metal) | Cargas como banco de dados de alto desempenho, HPC e GPU intensiva podem sofrer com a camada de abstração. |
+| Outra Tecnologia | Aplicações Desktop Gráficas (Flatpak, Snap, AppImage) | Foram feitos para distribuir aplicativos com interface gráfica. |
+| Outra Tecnologia | Gerenciar configurações de servidores existentes (Ansible, Puppet, Chef, Terraform) | Atendem a infraestrutura mutável ou provisionamento de recursos, não o empacotamento de aplicações. |
+| Outra Tecnologia | Aplicações WebAssembly e Execução muito leve (WasmEdge, Wasmtime, Spin) | Inicializam em milissegundos, com isolamento por sandbox e menor consumo. |
+| Outra Tecnologia | Aplicação que é um único binário (Systemd + Binário Estático) | Para um serviço simples e auto-contido, um contêiner pode ter complexidade desnecessária. | 
 
   </div>
   </details>          
