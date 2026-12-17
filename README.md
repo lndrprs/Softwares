@@ -919,6 +919,7 @@
 
 <br>  
 
+| Nome  | Descrição |
 |-------|-----------|
 | Base Image | Imagem inicial sobre a qual outra é construída, definida pela instrução "FROM". |
 | BuildKit | Motor de Build do Docker. Padrão nas versões recentes. |
