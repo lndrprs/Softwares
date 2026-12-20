@@ -1100,8 +1100,30 @@
 | Outra Tecnologia | Aplicação que é um único binário (Systemd + Binário Estático) | Para um serviço simples e auto-contido, um contêiner pode ter complexidade desnecessária. | 
 
   </div>
-  </details>          
+  </details> 
+
+</div>
+</details>
   
+  
+<details>
+  <summary><b> 3.2. Kubernetes - Referência: <a href="https://kubernetes.io/docs/home/"> Documentação Técnica</a></b></summary>
+  <div align="left">
+
+<br>
+    
+  <details>
+  <summary> 3.2.1. Glossário </summary>
+  <div align="Center">
+
+<br>  
+
+| Nome  | Descrição |
+|-------|-----------|
+
+ 
+  </div>
+  </details>      
 
 </div>
 </details>
