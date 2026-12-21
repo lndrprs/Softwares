@@ -1120,6 +1120,10 @@
 
 | Nome  | Descrição |
 |-------|-----------|
+| Admission Controller | Plugin do API Server que intercepta requisições depois da autenticação e autorização, para validá-las ou modificá-las, antes de gravá-las no etcd. |
+| Affinity / Anti-Affinity | Regras que influenciam onde o scheduler aloca Pods. Node Affinity os atrai a nós com certos labels, e Pod (Anti) Affinity os aproxima ou afasta de outros pods. |
+| Annotation | Metadado chave-valor não identificador, usado por ferramentas e controllers para guardar informações extras (Ao contrário das labels, não serve para seleção). |
+| API Server (kube-apiserver) | Componente do Control Plane que expõe a API REST do Kubernetes. É o ponto de entrada de todas as operações e o único que se comunica diretamente com o etcd. |
 
  
   </div>
