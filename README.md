@@ -1124,7 +1124,24 @@
 | Affinity / Anti-Affinity | Regras que influenciam onde o scheduler aloca Pods. Node Affinity os atrai a nós com certos labels, e Pod (Anti) Affinity os aproxima ou afasta de outros pods. |
 | Annotation | Metadado chave-valor não identificador, usado por ferramentas e controllers para guardar informações extras (Ao contrário das labels, não serve para seleção). |
 | API Server (kube-apiserver) | Componente do Control Plane que expõe a API REST do Kubernetes. É o ponto de entrada de todas as operações e o único que se comunica diretamente com o etcd. |
-
+| Cloud Controller Manager | Componente que integra o cluster à API do provedor de nuvem, gerenciando nós, rotas e load balancers. |
+| Cluster | Conjunto de máquinas (nós) que executa aplicações em contêineres, composto por um control plane e worker nodes. |
+| Cluster Autoscaler | Componente que adiciona ou remove nós automaticamente, conforme haja Pods Pendentes por falta de recursos ou nós subutilizados. |
+| ClusterIP | Tipo padrão de service, que expõe o serviço em um IP virtual acessível apenas dentro do cluster. |
+| CNI (Container Network Interface) | Especificação e conjunto de plugins que configuram a rede dos Pods. Exemplo: Calico, Cilium, Flannel e Weave. |
+| ConfigMap | Objeto que armazena configuração não sensível (pares chave-valor ou arquivos), separando-a da imagem do contêiner. | 
+| Container Runtime | Software que executa os contêineres em cada nó (Ex.: Containerd, CRI-O). |
+| Context | Combinação de cluster, usuário e namespace de Kubeconfig, que define para onde o kubectl envia os comandos. |
+| Control Loop | Ciclo contínuo de um controller: Observa o estado atual, compara com o estado desejado e age para reduzir a diferença (Reconciliação). |
+| Control Plane | Conjunto de Componentes que gerencia o Cluster: API Server, etcd, scheduler e Controller Manager. |
+| Controller | Processo que executa um control loop para um tipo de recurso (Ex.: Deployment, ReplicaSet, Node). |
+| Cordon / Drain | Cordon marca um nó como não agendável. Drain o esvazia, removendo os Pods de forma controlada, para manutenção. |
+| CoreDNS | Servidor DNS do Cluster, responsável pela resolução de nomes de Services e Pods (Ex.: servico.namespace.svc.cluster.local). |
+| CRD (Custom Resource Definition) | Recurso que estende a API do Kubernetes com novos tipos de objeto, criados e gerenciados como os nativos. |
+| CRI (Container Runtime Interface) | Interface que permite ao kubelet se comunicar com diferentes container runtimes. |
+| CronJob | Recurso que cria Jobs de forma agendada, usando a sintaxe do Cron. |
+| CSI (Container Storage Interface) | Padrão que permite sistemas de armazenamento de terceiros se integrarem ao Kubernetes por meio de Drivers. | 
+ 
  
   </div>
   </details>      
