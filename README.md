@@ -1141,7 +1141,13 @@
 | CRI (Container Runtime Interface) | Interface que permite ao kubelet se comunicar com diferentes container runtimes. |
 | CronJob | Recurso que cria Jobs de forma agendada, usando a sintaxe do Cron. |
 | CSI (Container Storage Interface) | Padrão que permite sistemas de armazenamento de terceiros se integrarem ao Kubernetes por meio de Drivers. | 
- 
+| DaemonSet | Garante que uma cópia de um Pod rode em todos os nós (ou em um subconjunto). Útil para agentes de logs, monitoramento e rede. | 
+| Deployment | Recurso que gerencia Pods stateless por meio de ReplicaSets, com atualização gradual, rollback e escalonamento. |
+| Desired State | Estado desejado dos recursos, declarado em manifestos. O Kubernetes trabalha continuamente para fazer o estado real corresponder a ele. |
+| Endpoints / EndpointSlice | Objetos que listam os endereços IP e Portas dos Pods por trás de um service. O endpointslice é a versão mais escalável. |
+| Ephemeral Container | Contêiner temporário adicionado a um Pod em execução, usado para depuração. |
+| etcd | Banco de dados chave-valor distribuído e consistente, que armazena todo o estado do cluster. | 
+| Eviction | Remoção de um Pod de um nó, por pressão de recursos, drain ou preempção por prioridade. | 
  
   </div>
   </details>      
