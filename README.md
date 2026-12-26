@@ -1148,6 +1148,7 @@
 | Ephemeral Container | Contêiner temporário adicionado a um Pod em execução, usado para depuração. |
 | etcd | Banco de dados chave-valor distribuído e consistente, que armazena todo o estado do cluster. | 
 | Eviction | Remoção de um Pod de um nó, por pressão de recursos, drain ou preempção por prioridade. | 
+|
  
   </div>
   </details>      
