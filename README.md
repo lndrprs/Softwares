@@ -1155,7 +1155,8 @@
 | Ingress | Objeto que define regras de roteamento HTTP/HTTPS externo para Services (Host, Caminho, TLS). Exige um Ingress Controller. |
 | Ingress Controller | Componente que Implementa as regras do Ingress (NGINX Ingress, Traefik, HAProxy). |
 | Init Container | Contêiner que roda e termina antes dos contêineres principais do Pod, usado para preparar o ambiente (Migrações, espera por dependências). |
-| Job | 
+| Job | Recurso que executa um ou mais Pods até a conclusão bem-sucedida de uma tarefa finita. |
+| Kind / Minikube | 
  
   </div>
   </details>      
