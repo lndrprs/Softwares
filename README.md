@@ -1169,7 +1169,9 @@
 | LimitRange | Política que define valores mínimos, máximos e padrão de recursos para contêineres ou Pods em um namespace. | 
 | Liveness Probe | Verificação que detecta se um contêiner travou. Se falhar, o kubelet o reinicia. |
 | LoadBalancer | Tipo de Service que provisiona um balanceador de carga externo no provedor da Nuvem. |
-| 
+| Managed Kubernetes | Serviço em que o provedor gerencia o control plane (EKS, GKE, AKS). |
+| Manifest | Arquivo YAML ou JSON que descreve declarativamente um objeto do Kubernetes. |
+| Metrics Server | Componente que coleta métricas de uso de CPU e memória de nós e Pods, usadas por kubectl top e pelo HPA. | 
 
  
   </div>
