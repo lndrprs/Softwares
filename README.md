@@ -1172,6 +1172,10 @@
 | Managed Kubernetes | Serviço em que o provedor gerencia o control plane (EKS, GKE, AKS). |
 | Manifest | Arquivo YAML ou JSON que descreve declarativamente um objeto do Kubernetes. |
 | Metrics Server | Componente que coleta métricas de uso de CPU e memória de nós e Pods, usadas por kubectl top e pelo HPA. | 
+| Namespace | Divisão lógica do cluster que isola recursos, nomes, quotas e políticas de acesso entre equipes ou ambientes. |
+| NetworkPolicy | Regra que controla o tráfego de rede permitido entre Pods e destinos externos. Exige um plugin CNI compatível. |
+| Node | Máquina (Física ou Virtual) do cluster onde os Pods são executados. |
+| NodePort | Tipo de Service que expõe o serviço em uma porta Fixa, em todos os Nós. | 
 
  
   </div>
