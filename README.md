@@ -1156,7 +1156,16 @@
 | Ingress Controller | Componente que Implementa as regras do Ingress (NGINX Ingress, Traefik, HAProxy). |
 | Init Container | Contêiner que roda e termina antes dos contêineres principais do Pod, usado para preparar o ambiente (Migrações, espera por dependências). |
 | Job | Recurso que executa um ou mais Pods até a conclusão bem-sucedida de uma tarefa finita. |
-| Kind / Minikube | 
+| Kind / Minikube | Ferramentas para criar clusters Kubernetes locais em desenvolvimento e testes. O kind usa contêineres Docker como nós. |
+| kube-controller-manager | Component do control plane que executa os principais controllers (Node, Deployment, ReplicaSet, Job etc.). |
+| kube-proxy | Agente em cada nó que implementa as regras de rede dos Services, encaminhando o tráfego aos Pods (via iptables ou IPVS). |
+| kube-scheduler | Component que decide em qual nó cada novo Pod será executado, com base em recursos, restrições e afinidades. |
+| kubeconfig | Arquivo com clusters, usuários e contexts usados pelo kubectl para acessar os clusters. |
+| kubectl | Ferramenta de linha de comando para interagir com a API do Kubernetes. |
+| kubelet | Agente que roda em cada nó, garantindo que os contêineres descritos nos Pods estejam em execução e saudáveis. |
+| Kubernetes (K8s) | Plataforma de código aberto para orquestração de contêineres. O "8" em "K8s" representa as oitro letras entre "K" e o "s". |
+| Kustomize | Ferramenta nativa (integrada ao kubectl) que personaliza manifestos por bases e overlays, sem templates. | 
+
  
   </div>
   </details>      
