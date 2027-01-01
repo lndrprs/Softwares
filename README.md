@@ -1165,6 +1165,11 @@
 | kubelet | Agente que roda em cada nó, garantindo que os contêineres descritos nos Pods estejam em execução e saudáveis. |
 | Kubernetes (K8s) | Plataforma de código aberto para orquestração de contêineres. O "8" em "K8s" representa as oitro letras entre "K" e o "s". |
 | Kustomize | Ferramenta nativa (integrada ao kubectl) que personaliza manifestos por bases e overlays, sem templates. | 
+| Label | Par chave-valor associado a objetos, usado para identificar, agrupar e selecionar recursos. |
+| LimitRange | Política que define valores mínimos, máximos e padrão de recursos para contêineres ou Pods em um namespace. | 
+| Liveness Probe | Verificação que detecta se um contêiner travou. Se falhar, o kubelet o reinicia. |
+| LoadBalancer | Tipo de Service que provisiona um balanceador de carga externo no provedor da Nuvem. |
+| 
 
  
   </div>
