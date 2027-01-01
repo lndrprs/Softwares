@@ -1151,6 +1151,8 @@
 | Finalizer | Chave em um objeto que impede sua exclusão até que um controller conclua tarefas de limpeza. | 
 | Gateway API | SUcessor do Ingress, com API mais espressiva e flexível (Gateway, HTTPRoute) para gerenciar o tráfego de entrada. | 
 | Helm | Gerenciador de pacotes do Kubernetes. Um chart agrupa manifestos parametrizáveis, instalados como releases versionadas. | 
+| HPA (Horizontal Pod Autoscaler) | Ajusta automaticamente o número de réplicas de um Deployment (ou similar), com base em CPU, memória ou métricas customizadas. |
+| 
  
   </div>
   </details>      
