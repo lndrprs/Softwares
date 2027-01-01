@@ -1152,7 +1152,10 @@
 | Gateway API | SUcessor do Ingress, com API mais espressiva e flexível (Gateway, HTTPRoute) para gerenciar o tráfego de entrada. | 
 | Helm | Gerenciador de pacotes do Kubernetes. Um chart agrupa manifestos parametrizáveis, instalados como releases versionadas. | 
 | HPA (Horizontal Pod Autoscaler) | Ajusta automaticamente o número de réplicas de um Deployment (ou similar), com base em CPU, memória ou métricas customizadas. |
-| 
+| Ingress | Objeto que define regras de roteamento HTTP/HTTPS externo para Services (Host, Caminho, TLS). Exige um Ingress Controller. |
+| Ingress Controller | Componente que Implementa as regras do Ingress (NGINX Ingress, Traefik, HAProxy). |
+| Init Container | Contêiner que roda e termina antes dos contêineres principais do Pod, usado para preparar o ambiente (Migrações, espera por dependências). |
+| Job | 
  
   </div>
   </details>      
